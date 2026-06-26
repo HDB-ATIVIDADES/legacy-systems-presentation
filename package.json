@@ -1,0 +1,20 @@
+{
+  "name": "sistemas-legados-presentation",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Sistemas Legados: Como Sobreviver Sem Perder a Sanidade",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide": "^0.400.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.1",
+    "tailwindcss": "^4.3.1",
+    "vite": "^6.0.0"
+  }
+}

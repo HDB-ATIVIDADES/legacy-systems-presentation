@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistemas Legados: Como Sobreviver Sem Perder a Sanidade</title>
+  <meta name="description" content="Um guia prático para enfrentar o código que paga as contas, manter a sanidade da equipe e evoluir com segurança.">
+  <meta name="author" content="Wagner Sousa">
+  <meta property="og:title" content="Sistemas Legados: Como Sobreviver Sem Perder a Sanidade">
+  <meta property="og:description" content="Um guia prático para enfrentar o código que paga as contas, manter a sanidade da equipe e evoluir com segurança.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <header id="hero" class="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__content container">
+      <h1 class="hero__title text-balance">Sistemas Legados:<br><span>Como Sobreviver Sem Perder a Sanidade</span></h1>
+      <p class="hero__subtitle">Um guia prático para enfrentar o código que paga as contas, manter a sanidade da equipe e evoluir com segurança.</p>
+      <div class="hero__author">
+        <span class="hero__name">Wagner Sousa</span>
+        <div class="hero__links">
+          <a href="https://github.com/wagner-sousa" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/wagner-sousa-calazans/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+        </div>
+      </div>
+      <p class="hero__question">Quem aqui já abriu um sistema e pensou: <em>&ldquo;Quem foi o maluco que fez isso?&rdquo;</em></p>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="legado" class="section">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">O que é um Sistema Legado?</h2>
+        </div>
+        <p class="section__lead">
+          Todo desenvolvedor quer criar algo novo. Até o dia em que descobre que o sistema que paga seu salário foi escrito há 20 anos.
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="card card--danger">
+            <div class="card__icon" aria-hidden="true"><i data-lucide="x-circle"></i></div>
+            <h3 class="card__title">Mitos</h3>
+            <ul class="card__list">
+              <li>Sistema velho</li>
+              <li>Tecnologia antiga</li>
+              <li>Código ruim</li>
+            </ul>
+          </div>
+          <div class="card card--success">
+            <div class="card__icon" aria-hidden="true"><i data-lucide="check-circle"></i></div>
+            <h3 class="card__title">Realidade</h3>
+            <ul class="card__list">
+              <li>Sistema que gera valor para o negócio</li>
+              <li>Possui alto risco de alteração</li>
+              <li>Carrega anos de regras de negócio</li>
+            </ul>
+          </div>
+        </div>
+        <div class="examples">
+          <p class="examples__label">Exemplos:</p>
+          <div class="examples__grid">
+            <span class="examples__item"><i data-lucide="file-spreadsheet"></i> Excel</span>
+            <span class="examples__item"><i data-lucide="building-2"></i> SAP</span>
+            <span class="examples__item"><i data-lucide="server"></i> ERP interno</span>
+            <span class="examples__item"><i data-lucide="code"></i> Sistema desenvolvido em casa</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="em-todo-lugar" class="section section--alt">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">O Legado Está em Todo Lugar</h2>
+        </div>
+        <p class="section__lead">
+          Não se engane achando que legado é apenas COBOL em um porão; ele está na superfície das maiores empresas do mundo.
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article class="card card--icon-top">
+            <span class="card__icon-svg" aria-hidden="true"><i data-lucide="bar-chart-3"></i></span>
+            <h3 class="card__title">Excel é legado?</h3>
+            <p class="card__text">Planilhas que controlam processos críticos, muitas vezes o Excel é mais crítico que o ERP.</p>
+          </article>
+          <article class="card card--icon-top">
+            <span class="card__icon-svg" aria-hidden="true"><i data-lucide="building-2"></i></span>
+            <h3 class="card__title">SAP é legado?</h3>
+            <p class="card__text">Muitas empresas dependem de versões com décadas de existência.</p>
+          </article>
+          <article class="card card--icon-top">
+            <span class="card__icon-svg" aria-hidden="true"><i data-lucide="box"></i></span>
+            <h3 class="card__title">Monólitos são legados?</h3>
+            <p class="card__text">Nem sempre. Mas muitos sistemas críticos são monolíticos.</p>
+          </article>
+        </div>
+
+        <div class="monolito-detail">
+          <p class="monolito-detail__note">Empresas como Amazon, Facebook e Stack Overflow nasceram como monolitos.</p>
+          <p class="monolito-detail__note">Se essas gigantes provaram que monolitos funcionam, o risco surge quando o entendimento da estrutura se perde. O problema não é o monólito. O problema é um monólito <strong>sem entendimento</strong>.</p>
+        </div>
+
+        <blockquote class="blockquote">
+          <p>Legado não é tecnologia. É dependência do negócio.</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <div class="iceberg-wrapper">
+      <div class="iceberg-bg" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 260" preserveAspectRatio="xMidYMid meet">
+          <path d="M 25 95 L 5 155 L 45 210 L 110 230 L 160 210 L 185 155 L 165 95" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.5" />
+          <path d="M 25 95 L 65 15 L 80 30 L 110 60 L 120 30 L 150 50 L 165 95" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          <line x1="0" y1="95" x2="200" y2="95" stroke="currentColor" stroke-width="0.5" opacity="0.25" />
+        </svg>
+      </div>
+
+      <section id="primeiro-contato" class="section section--deep section--deep-1">
+        <div class="container">
+          <div class="section__header">
+            <h2 class="section__title">O Primeiro Contato</h2>
+          </div>
+        <p class="section__lead">
+          Abrir um projeto legado pela primeira vez é um teste de resistência emocional para qualquer desenvolvedor.
+        </p>
+        <p class="section__sub-lead">Você abre o projeto e encontra:</p>
+        <ul class="bullet-list">
+          <li>Arquivos com 90 mil linhas</li>
+          <li>Sem testes</li>
+          <li>Sem documentação</li>
+          <li>Padrões inexistentes</li>
+        </ul>
+        <div class="reactions">
+          <div class="reaction">
+            <span class="reaction__number">1</span>
+            <div>
+              <h3 class="reaction__title">Primeira reação</h3>
+              <p class="reaction__text">&ldquo;Vou reescrever tudo.&rdquo;</p>
+            </div>
+          </div>
+          <div class="reaction reaction--fade">
+            <span class="reaction__number">2</span>
+            <div>
+              <h3 class="reaction__title">Segunda reação</h3>
+              <p class="reaction__text">&ldquo;Talvez eu não devesse.&rdquo;</p>
+            </div>
+          </div>
+          <div class="reaction reaction--giveup">
+            <span class="reaction__number">3</span>
+            <div>
+              <h3 class="reaction__title">Terceira reação</h3>
+              <p class="reaction__text">&ldquo;Talvez eu devesse procurar outro emprego.&rdquo;</p>
+            </div>
+          </div>
+        </div>
+        <figure class="scene">
+          <blockquote>
+            <p><strong>Desenvolvedor Júnior:</strong> &ldquo;Mas isso está errado.&rdquo;</p>
+            <p><strong>Sistema:</strong> &ldquo;Estou em produção há 15 anos.&rdquo;</p>
+            <p><strong>Cliente:</strong> &ldquo;Funciona.&rdquo;</p>
+          </blockquote>
+          <figcaption>Nem toda decisão estranha foi um erro. Às vezes foi sobrevivência.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+      <section id="refatoracao" class="section section--deep section--deep-2">
+        <div class="container">
+          <div class="section__header">
+            <h2 class="section__title">Refatoração: O erro mais comum na tentativa de implementar stacks novas</h2>
+          </div>
+        <p class="section__lead">Por que as tentativas de modernizações costumam falhar?</p>
+        <div class="traps">
+          <article class="trap">
+            <h3 class="trap__title"><i data-lucide="code-2"></i> Reescrever em React</h3>
+            <p class="trap__text">Front-end moderno não resolve regra de negócio embutida em <em>stored procedure</em>.</p>
+          </article>
+          <article class="trap">
+            <h3 class="trap__title"><i data-lucide="share-2"></i> Migrar para microserviços</h3>
+            <p class="trap__text">Migrar para arquiteturas complexas apenas por tecnologias novas aumenta o custo sem garantia de retorno. O verdadeiro desafio são as milhares de regras de exceção que nunca foram documentadas.</p>
+          </article>
+          <article class="trap">
+            <h3 class="trap__title"><i data-lucide="database"></i> Trocar banco</h3>
+            <p class="trap__text">Trocar o banco de dados é fácil; o difícil é garantir que dados legados continuem íntegros na nova estrutura.</p>
+          </article>
+          <article class="trap">
+            <h3 class="trap__title"><i data-lucide="rotate-ccw"></i> Refazer tudo do zero</h3>
+            <p class="trap__text">Reescrever um sistema inteiro do zero raramente termina bem. O conhecimento acumulado nos anos de produção se perde.</p>
+          </article>
+        </div>
+        <p class="trap__text" style="margin-top: 2rem;">O verdadeiro desafio não é a stack técnica, mas as milhares de regras de exceção que nunca foram documentadas. A tecnologia quase nunca é o verdadeiro problema. Muitas vezes o problema é entender as regras de negócio.</p>
+      </div>
+    </section>
+
+      <section id="migracoes" class="section section--deep section--deep-3">
+        <div class="container">
+          <div class="section__header">
+            <h2 class="section__title">Migrações &times; Resistência Cultural</h2>
+          </div>
+        <p class="section__lead">
+          Os maiores desafios de uma migração n&atilde;o são t&eacute;cnicos.
+        </p>
+        <div class="challenges">
+          <h3 class="challenges__title">Os maiores desafios:</h3>
+          <ul class="challenges__list">
+            <li>Usuários resistentes</li>
+            <li>Processos escondidos</li>
+            <li>Regras não documentadas</li>
+            <li>Medo da mudança</li>
+          </ul>
+        </div>
+        <blockquote class="blockquote" style="margin-bottom: 3rem;">
+          <p>Maior problema de uma migração: Não é o custo. Não é a tecnologia. <strong>É a cultura.</strong></p>
+        </blockquote>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6" style="margin-bottom: 3rem;">
+          <div class="card card--quote">
+            <h3 class="card__title">O que os usuários dizem</h3>
+            <ul class="card__list card__list--quotes">
+              <li>&ldquo;Sempre fiz assim.&rdquo;</li>
+              <li>&ldquo;O sistema antigo era melhor.&rdquo;</li>
+              <li>&ldquo;Onde fica o botão que sumiu?&rdquo;</li>
+            </ul>
+          </div>
+          <div class="card card--cost">
+            <h3 class="card__title">Difícil é:</h3>
+            <ul class="card__list">
+              <li>Migrar <strong>sem parar a operação</strong></li>
+              <li>Preservar dados</li>
+              <li>Preservar regras de negócio</li>
+              <li>Convencer usuários</li>
+            </ul>
+          </div>
+        </div>
+        <div class="highlight highlight--info">
+          <p>Tecnologia raramente é o maior desafio.<br>A resistência cultural costuma custar mais.</p>
+        </div>
+      </div>
+    </section>
+    </div>
+
+    <section id="sobreviver" class="section section--alt">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">Ent&atilde;o, Como Sobreviver?</h2>
+        </div>
+        <p class="section__lead">
+          Simples: <strong>Não tente entender tudo!</strong>
+        </p>
+
+        <div class="do-list">
+          <h3 class="do-list__title">Faça:</h3>
+          <div class="steps steps--compact grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="step">
+              <span class="step__num">01</span>
+              <div class="step__body">
+                <h4 class="step__title">Mapear funcionalidades</h4>
+                <p class="step__text">Identifique o que realmente importa para o negócio antes de tocar em qualquer linha.</p>
+              </div>
+            </div>
+            <div class="step">
+              <span class="step__num">02</span>
+              <div class="step__body">
+                <h4 class="step__title">Entender fluxos críticos</h4>
+                <p class="step__text">Documente os caminhos mais usados e os pontos de maior fragilidade.</p>
+              </div>
+            </div>
+            <div class="step">
+              <span class="step__num">03</span>
+              <div class="step__body">
+                <h4 class="step__title">Identificar riscos</h4>
+                <p class="step__text">Antes de alterar, entenda o impacto de cada mudança.</p>
+              </div>
+            </div>
+            <div class="step">
+              <span class="step__num">04</span>
+              <div class="step__body">
+                <h4 class="step__title">Criar documentação</h4>
+                <p class="step__text">Documentação é investimento, não custo.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="strategies">
+          <h3 class="strategies__title">Estratégias práticas:</h3>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+            <div class="card card--icon-top">
+              <span class="card__icon-svg" aria-hidden="true"><i data-lucide="file-text"></i></span>
+              <h4 class="card__title">Criar documentação</h4>
+              <p class="card__text">Documente o que existe antes de planejar o que virá.</p>
+            </div>
+            <div class="card card--icon-top">
+              <span class="card__icon-svg" aria-hidden="true"><i data-lucide="map"></i></span>
+              <h4 class="card__title">Mapear fluxos críticos</h4>
+              <p class="card__text">Conheça os caminhos mais importantes do sistema.</p>
+            </div>
+            <div class="card card--icon-top">
+              <span class="card__icon-svg" aria-hidden="true"><i data-lucide="hard-drive"></i></span>
+              <h4 class="card__title">Fazer backups</h4>
+              <p class="card__text">Backup é obrigatório. Antes de mexer, garanta que pode voltar.</p>
+            </div>
+            <div class="card card--icon-top">
+              <span class="card__icon-svg" aria-hidden="true"><i data-lucide="git-branch"></i></span>
+              <h4 class="card__title">Evoluir aos poucos</h4>
+              <p class="card__text">Refatore partes pequenas e isoladas em vez de tentar grandes "Big Bangs" de migração.</p>
+            </div>
+          </div>
+        </div>
+
+        <blockquote class="blockquote">
+          <p>O objetivo é transformar o desconhecido em conhecido.</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="modernizando" class="section section--wide">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">Modernizando sem destruir o que funciona</h2>
+        </div>
+        <p class="section__lead">
+          Existem formas inteligentes de contornar o legado sem precisar substituí-lo inteiramente, reduzindo a dor sem aumentar o risco.
+        </p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <article class="card card--icon-top">
+            <span class="card__icon-svg" aria-hidden="true"><i data-lucide="link-2"></i></span>
+            <h3 class="card__title">APIs ao redor</h3>
+            <p class="card__text">Encapsule o legado com APIs modernas e integre sem reescrever.</p>
+          </article>
+          <article class="card card--icon-top">
+            <span class="card__icon-svg" aria-hidden="true"><i data-lucide="palette"></i></span>
+            <h3 class="card__title">Melhorias de UX</h3>
+            <p class="card__text">Às vezes a melhor melhoria está na camada visual — sem tocar no <em>back-end</em>.</p>
+          </article>
+          <article class="card card--icon-top">
+            <span class="card__icon-svg" aria-hidden="true"><i data-lucide="cpu"></i></span>
+            <h3 class="card__title">IA como aliada</h3>
+            <p class="card__text">Use IA para explicar código antigo, gerar documentação e criar testes. Ela acelera o entendimento, mas não substitui.</p>
+          </article>
+          <article class="card card--icon-top">
+            <span class="card__icon-svg" aria-hidden="true"><i data-lucide="zap"></i></span>
+            <h3 class="card__title">Automações</h3>
+            <p class="card__text">Automatize tarefas repetitivas e reduz a chance de erro humano nas manutenções.</p>
+          </article>
+        </div>
+
+        <div class="compat-section">
+          <h3 class="compat-section__title">Sistemas antigos sofrem com:</h3>
+          <ul class="compat-list">
+            <li><i data-lucide="globe"></i> Mudanças de navegador</li>
+            <li><i data-lucide="shield"></i> TLS e certificados</li>
+            <li><i data-lucide="webhook"></i> APIs descontinuadas</li>
+            <li><i data-lucide="package"></i> Frameworks abandonados</li>
+          </ul>
+          <p class="compat-section__text">Às vezes o código continua funcionando. O ecossistema não.</p>
+        </div>
+
+        <div class="highlight highlight--info" style="margin-top: 3rem;">
+          <p>O legado de amanhã é o código que estamos escrevendo hoje.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="legado-hoje" class="section section--alt">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">O Legado do Código de Hoje</h2>
+        </div>
+        <p class="section__lead">
+          Trabalhar com sistemas legados ensina humildade e a importância de respeitar quem manteve a empresa viva até aqui.
+        </p>
+        <div class="learnings">
+          <h3 class="learnings__title">O que aprendi trabalhando com sistemas legados?</h3>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="card card--insight">
+              <span class="card__icon-svg" aria-hidden="true"><i data-lucide="heart-handshake"></i></span>
+              <h4 class="card__title">Legado não é inimigo</h4>
+              <p class="card__text">Nem tudo precisa ser reescrito.</p>
+            </div>
+            <div class="card card--insight">
+              <span class="card__icon-svg" aria-hidden="true"><i data-lucide="book-open"></i></span>
+              <h4 class="card__title">Documentação é investimento</h4>
+              <p class="card__text">Ela paga juros com o tempo.</p>
+            </div>
+            <div class="card card--insight">
+              <span class="card__icon-svg" aria-hidden="true"><i data-lucide="hard-drive"></i></span>
+              <h4 class="card__title">Backup é obrigatório</h4>
+              <p class="card__text">Antes de mexer, garanta que pode voltar.</p>
+            </div>
+            <div class="card card--insight">
+              <span class="card__icon-svg" aria-hidden="true"><i data-lucide="brain"></i></span>
+              <h4 class="card__title">Conhecimento &gt; Tecnologia</h4>
+              <p class="card__text">Entender o negócio vale mais que dominar a <em>stack</em> mais recente.</p>
+            </div>
+            <div class="card card--insight">
+              <span class="card__icon-svg" aria-hidden="true"><i data-lucide="users"></i></span>
+              <h4 class="card__title">Pessoas &gt; Código</h4>
+              <p class="card__text">Documente, comunique e respeite quem vem depois de você.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <blockquote class="footer__quote">
+        <p>Seja burro e preguiçoso</p>
+      </blockquote>
+      <p class="footer__principle">Inspirado no princípio da engenharia:</p>
+      <ul class="footer__principles">
+        <li>Seja <strong>preguiçoso</strong> o suficiente para automatizar.</li>
+        <li>Seja <strong>cauteloso</strong> o suficiente para não reinventar.</li>
+        <li>Seja <strong>humilde</strong> o suficiente para respeitar quem manteve o sistema antes de você.</li>
+      </ul>
+      <p class="footer__reminder">Se funciona, não mexa. Se precisar mexer, saiba exatamente por quê. E não reinvente a roda.</p>
+      <div class="footer__meta">
+        <span>Wagner Sousa</span>
+        <div class="footer__links">
+          <a href="https://github.com/wagner-sousa" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://linkedin.com/in/wagner-sousa-calazans/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>
